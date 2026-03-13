@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Educación Física - GNA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/icons8-gimnasio-96.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div>
+                <img class="logo-container" src="logo.jpeg" alt="Logo Gendarmería">
+            </div>
+            <h1>Educación Física</h1>
+        </header>
+
+        <form id="formFisico">
+
+            <fieldset>
+                <legend><i class="fas fa-user-shield"></i> Datos Personales</legend>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Jerarquía</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-medal"></i>
+                            <select name="jerarquia" required>
+                                <option value="">Seleccione jerarquía...</option>
+                                <option>Comandante General</option>
+                                <option>Comandante Mayor</option>
+                                <option>Comandante Principal</option>
+                                <option>Comandante</option>
+                                <option>Segundo Comandante</option>
+                                <option>Primer Alférez</option>
+                                <option>Alférez</option>
+                                <option>Subalférez</option>
+                                <option>Suboficial Mayor</option>
+                                <option>Suboficial Principal</option>
+                                <option>Sargento Ayudante</option>
+                                <option>Sargento Primero</option>
+                                <option>Sargento</option>
+                                <option>Cabo Primero</option>
+                                <option>Cabo</option>
+                                <option>Gendarme</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Nombre y Apellido</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-user"></i>
+                            <input type="text" name="nombre" placeholder="Juan Pérez" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>M.I. / D.N.I.</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-id-card"></i>
+                            <input type="text" name="mi" placeholder="00.000.000" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>C.E. (Credencial Estadística)</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-fingerprint"></i>
+                            <input type="text" name="ce" placeholder="Nro de Legajo" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Fecha de Nacimiento</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-calendar-alt"></i>
+                            <input type="date" name="fecha_nac" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Lugar de Nacimiento</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-globe-americas"></i>
+                            <input type="text" name="lugar_nac" placeholder="Ciudad, Provincia" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Estado Civil</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-heart"></i>
+                            <select name="estado_civil" required>
+                                <option value="">Seleccione...</option>
+                                <option>Soltero/a</option>
+                                <option>Casado/a</option>
+                                <option>Divorciado/a</option>
+                                <option>Viudo/a</option>
+                                <option>Unión Convivencial</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Unidad de Origen</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-building"></i>
+                            <input type="text" name="unidad" placeholder="Ej: Escuadrón 1..." required>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend><i class="fas fa-map-marker-alt"></i> Contacto y Domicilio</legend>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Teléfono Particular</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" name="tel_part" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Teléfono Alternativo</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-mobile-alt"></i>
+                            <input type="tel" name="tel_alt" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Calle</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-road"></i>
+                            <input type="text" name="calle" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Número</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-hashtag"></i>
+                            <input type="text" name="numero" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mza / Dpto / Casa (Opcional)</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-door-closed"></i>
+                            <input type="text" name="detalles_domicilio">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Localidad</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-city"></i>
+                            <input type="text" name="localidad" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Departamento</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-map"></i>
+                            <input type="text" name="departamento" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Provincia</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <select name="provincia" required>
+                                <option value="">Seleccione provincia...</option>
+                                <option>Buenos Aires</option>
+                                <option>Ciudad Autónoma de Buenos Aires</option>
+                                <option>Catamarca</option>
+                                <option>Chaco</option>
+                                <option>Chubut</option>
+                                <option>Córdoba</option>
+                                <option>Corrientes</option>
+                                <option>Entre Ríos</option>
+                                <option>Formosa</option>
+                                <option>Jujuy</option>
+                                <option>La Pampa</option>
+                                <option>La Rioja</option>
+                                <option>Mendoza</option>
+                                <option>Misiones</option>
+                                <option>Neuquén</option>
+                                <option>Río Negro</option>
+                                <option>Salta</option>
+                                <option>San Juan</option>
+                                <option>San Luis</option>
+                                <option>Santa Cruz</option>
+                                <option>Santa Fe</option>
+                                <option>Santiago del Estero</option>
+                                <option>Tierra del Fuego</option>
+                                <option>Tucumán</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Particular</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" name="email_part" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Institucional</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-user-tie"></i>
+                            <input type="email" name="email_inst" required>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">
+                <i class="fas fa-paper-plane"></i> Enviar Formulario
+            </button>
+
+        </form>
+
+    </div>
+
+    <a href="https://chat.whatsapp.com/Jxsl1zOBGvlGhSBCKt7ycV?mode=gi_t" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCa6p4Lfvp5e3HDq6ilFTbrOlME6umdIMY",
+            authDomain: "fomulariogn.firebaseapp.com",
+            projectId: "fomulariogn",
+            storageBucket: "fomulariogn.firebasestorage.app",
+            messagingSenderId: "429192447604",
+            appId: "1:429192447604:web:94a1c0ec42d7e91d58b321"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        const form = document.getElementById("formFisico");
+        const btnSubmit = form.querySelector(".btn-submit");
+
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            
+            // 1. Bloquear botón y feedback visual
+            btnSubmit.disabled = true;
+            btnSubmit.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+
+            // 2. Captura robusta de datos
+            const formData = new FormData(form);
+            const payload = Object.fromEntries(formData.entries());
+
+            try {
+                // 3. Envío a Firestore
+                const docRef = await addDoc(collection(db, "registros_fisicos"), {
+                    ...payload,
+                    fechaEnvio: serverTimestamp() // Usa el tiempo real del servidor
+                });
+
+                console.log("Registro exitoso con ID: ", docRef.id);
+                alert("¡Formulario enviado con éxito!");
+                form.reset();
+
+            } catch (error) {
+                console.error("Error al guardar: ", error);
+                alert("Hubo un error al enviar el formulario. Verifica tu conexión o los permisos de la base de datos.");
+            } finally {
+                // 4. Restaurar botón
+                btnSubmit.disabled = false;
+                btnSubmit.innerHTML = '<i class="fas fa-paper-plane"></i> Enviar Formulario';
+            }
+        });
+    </script>
+
+</body>
+</html>
